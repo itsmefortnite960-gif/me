@@ -1,0 +1,5 @@
+{
+    "name": "user/food-delivery",
+    "description": "Simple PHP Food Delivery Website",
+    "require": {}
+}
